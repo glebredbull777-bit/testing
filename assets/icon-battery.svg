@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Battery">
+<path id="Base" d="M9.5 1.33325H6.5V2.66659H5C4.44772 2.66659 4 3.1143 4 3.66658V13.6666C4 14.2189 4.44772 14.6666 5 14.6666H11C11.5523 14.6666 12 14.2189 12 13.6666V3.66659C12 3.1143 11.5523 2.66659 11 2.66659H9.5V1.33325Z" fill="white" fill-opacity="0.2"/>
+<path id="Charge" d="M4.00001 7.33325C4 7.88881 4 13.111 4 13.6666C4 14.2189 4.44772 14.6666 5 14.6666H11C11.5523 14.6666 12 14.2189 12 13.6666C12 13.111 12 7.88881 12 7.33325H4.00001Z" fill="white"/>
+</g>
+</svg>
